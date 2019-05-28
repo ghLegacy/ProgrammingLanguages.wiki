@@ -56,5 +56,7 @@
 ## YAGNI (You Aren't Going to Need It)
 "YAGNI-You-Arent-Going-to-Need-It":http://www.extremeprogramming.org/rules/early.html
 
+## Rails Best practices: https://github.com/flyerhzm/rails_best_practices
+
 ## DAMP (Descriptive And Meaningful Phrases)
 ## DRY (Don't Repeat Yourself)	

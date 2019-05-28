@@ -1,9 +1,33 @@
-# Internet Resources
+# Resources for Ruby, Rails, etc...
+## Ruby
 
-* [http://www.ruby-lang.org/ The official Ruby website] contains news and API documentation.
-** [http://www.ruby-lang.org/en/documentation/ruby-from-other-languages/to-ruby-from-java/ The Ruby guide for Java programmers] is a list of some of the major differences between Ruby and Java for programmers coming from a Java background.
-** [http://www.ruby-lang.org/en/documentation/quickstart/ The ruby in 20 minutes guide] is a nice short tutorial to learn some ruby basics.
-** [http://www.ruby-lang.org/en/documentation/ Their documentation page] has a number of links with good online resources.
-** [http://ruby-doc.org/core-2.2.2/Enumerable.html The API for the Enumerable module] can introduce you to some of the extremely useful methods that Enumerables (ie Array, Hash, Set, etc) have in ruby.
-* [http://mislav.uniqpath.com/poignant-guide/ Why's Poignant Guide to Ruby], if you can make sense of it.  This guide is considered by many to be a rite of passage for any would-be rubyist. It is not the greatest when moving to ruby from another language. Even learning a language for the first time ruby in 20 minutes might even be a better tutorial.
-* [http://tryruby.org/ Try Ruby!] is an interactive web tutorial that gets your feet wet in ruby.
+* "The official Ruby website":http://www.ruby-lang.org/
+* "The Ruby guide for Java programmers":http://www.ruby-lang.org/en/documentation/ruby-from-other-languages/to-ruby-from-java/
+* "The ruby in 20 minutes guide":http://www.ruby-lang.org/en/documentation/quickstart/
+* "Try Ruby!":http://tryruby.org/
+* "Ruby API documentation":http://ruby-doc.org/core/
+* "Style Guide":https://github.com/bbatsov/ruby-style-guide
+
+## Rails
+
+* "Rails Guides":http://guides.rubyonrails.org (note that there are guides for different versions, i.e., http://guides.rubyonrails.org/v5.0/, /http://guides.rubyonrails.org/v4.2/, etc)
+* "Michael Hartl's Rails Book":https://www.railstutorial.org/book 
+* "Style Guide":https://github.com/bbatsov/rails-style-guide
+* "Introduction to HAML":http://haml.info/tutorial.html
+* "The Odin Project: Ruby on Rails":https://www.theodinproject.com/courses/ruby-on-rails
+
+## RSpec
+
+* "Getting started with Rspec":http://www.relishapp.com/rspec/docs/gettingstarted
+* "An introduction to Rspec":http://blog.teamtreehouse.com/an-introduction-to-rspec
+* "Rspec Tutorial":http://code.tutsplus.com/tutorials/ruby-for-newbies-testing-with-rspec--net-21297
+* "Style Guides":http://betterspecs.org/
+* Getting Started with RSpec (3-part tutorial):
+** https://semaphoreci.com/community/tutorials/getting-started-with-rspec
+** https://semaphoreci.com/community/tutorials/rspec-subject-helpers-hooks-and-exception-handling
+** https://semaphoreci.com/community/tutorials/mocking-with-rspec-doubles-and-expectations
+
+## Model View Controller
+
+* "What is MVC":http://blog.codinghorror.com/understanding-model-view-controller/
+* "MVC and Rails":http://slash7.com/2005/02/22/mvc-the-most-vexing-conundrum/

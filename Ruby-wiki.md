@@ -49,9 +49,9 @@
 * "even more on Rails and SRP Decomposing fat models":http://blog.codeclimate.com/blog/2012/10/17/7-ways-to-decompose-fat-activerecord-models/
 	
 ## Dependency Injection
-"Dependency-Injection":http://martinfowler.com/articles/injection.html
-"Simple DI in Ruby":http://sporto.github.io/blog/2013/09/25/simple-dependency-injection/
-"DI Ruby example":http://solnic.eu/2013/12/17/the-world-needs-another-post-about-dependency-injection-in-ruby.html
+* "Dependency-Injection":http://martinfowler.com/articles/injection.html
+* "Simple DI in Ruby":http://sporto.github.io/blog/2013/09/25/simple-dependency-injection/
+* "DI Ruby example":http://solnic.eu/2013/12/17/the-world-needs-another-post-about-dependency-injection-in-ruby.html
 
 ## YAGNI (You Aren't Going to Need It)
 "YAGNI-You-Arent-Going-to-Need-It":http://www.extremeprogramming.org/rules/early.html

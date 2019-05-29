@@ -1,6 +1,7 @@
 # Python
 
 ## Pylint
+Official documentation: https://pylint.readthedocs.io/en/latest/intro.html
 ### How do I create a pylintrc file
 rc file can be created in any of the following locations based on requirement:
 

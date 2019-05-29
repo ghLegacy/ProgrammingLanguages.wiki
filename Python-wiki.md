@@ -3,8 +3,9 @@
 ## Pylint
 ### How do I create a pylintrc file
 rc file can be created in any of the following locations based on requirement:
-/etc/pylintrc for default global configuration
-~/.pylintrc for default user configuration
-<your project>/pylintrc for default project configuration (used when you'll run pylint <your project>)
+
+* /etc/pylintrc for default global configuration
+* ~/.pylintrc for default user configuration
+* <your project>/pylintrc for default project configuration (used when you'll run pylint <your project>)
 
 $ pylint --generate-rcfile > ~/.pylintrc

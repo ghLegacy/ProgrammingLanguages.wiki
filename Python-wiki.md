@@ -1,5 +1,5 @@
 # Python
-
+Style guide for python coding: https://www.python.org/dev/peps/pep-0008/#imports
 ## Pylint
 Official documentation: https://pylint.readthedocs.io/en/latest/intro.html
 ### How do I create a pylintrc file

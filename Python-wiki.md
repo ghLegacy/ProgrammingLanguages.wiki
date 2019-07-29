@@ -1,6 +1,6 @@
 # Python Resource Links
-Style guide for python coding: https://www.python.org/dev/peps/pep-0008/#imports
-Pylint: https://pylint.readthedocs.io/en/latest/intro.html
+* Style guide for python coding: https://www.python.org/dev/peps/pep-0008/#imports
+* Pylint: https://pylint.readthedocs.io/en/latest/intro.html
 
 ## How do I create a pylintrc file
 rc file can be created in any of the following locations based on requirement:

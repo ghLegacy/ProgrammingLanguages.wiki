@@ -94,3 +94,12 @@ cursor.execute('SELECT * FROM dbo.pass_types')
 for row in cursor:
     print('row = %r' % (row,))
 </pre>
+
+## Dictionary Key Handling:
+If you are merging two dictionaries with same key, the later will over write the values in the first one. 
+Lets say we have a ={(1,x),(2,y),(3,z)} and b = {(1,m),(4,n),(5,p)}   
+Following merging will have issues:
+* a.update(b) will result in a =  {(1,m),(2,y),(3,z),(4,n),(5,p)}
+* c= {**a,**b} = {(1,m),(2,y),(3,z),(4,n),(5,p)}
+
+If you are adding items with same key in a dictionary the later item will over write the previous ones.

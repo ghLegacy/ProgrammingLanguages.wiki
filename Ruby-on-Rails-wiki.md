@@ -9,12 +9,15 @@
 * "Style Guide":https://github.com/bbatsov/ruby-style-guide
 
 ## Rails
-
 * "Rails Guides":http://guides.rubyonrails.org (note that there are guides for different versions, i.e., http://guides.rubyonrails.org/v5.0/, /http://guides.rubyonrails.org/v4.2/, etc)
 * "Michael Hartl's Rails Book":https://www.railstutorial.org/book 
 * "Style Guide":https://github.com/bbatsov/rails-style-guide
 * "Introduction to HAML":http://haml.info/tutorial.html
 * "The Odin Project: Ruby on Rails":https://www.theodinproject.com/courses/ruby-on-rails
+### Rails Terms & Concepts:
+* Action and method in Rails controller: Action is also a method but it has a corresponding route, you can hit an action by using it's route but you can't call method an action if it doesn't have any route associated with it.
+e.g. In rails new, index, create, show, update, delete and edit are default actions, because all these methods have routes associated with them. But if you define a method in the controller which is called by an action but it doesn't have any route associated with it then its a method but not an action.
+
 
 ## RSpec
 
